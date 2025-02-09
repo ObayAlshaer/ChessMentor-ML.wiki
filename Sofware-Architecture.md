@@ -166,8 +166,55 @@ def class_name_to_fen(class_name):
   if not board.is_valid():
       raise ValueError("Invalid FEN")
   ```
+### **Handling Non-Chessboard Photos**
+To ensure the app works reliably, we handle cases where the input image is not a chessboard:
 
-### **User Feedback**
+### **1. Detection**
+- Use OpenCV’s `findChessboardCorners` to check for an 8x8 grid.
+- Validate the aspect ratio and confidence score of the detected board.
+
+### **2. Feedback**
+- Display an error message (e.g., *"No chessboard detected"*).
+- Suggest solutions (e.g., *"Try taking the photo from directly above the board"*).
+
+### **3. Fallback Mechanisms**
+- Allow users to manually select chessboard corners.
+- Reject low-confidence detections and prompt the user to retake the photo.
+
+### **4. Testing**
+- Test with non-chessboard images (e.g., walls, tables, partial boards).
+- Measure false positive and false negative rates.
+
+### **5. Example Code**
+```python
+def process_image(image):
+    try:
+        # Step 1: Detect chessboard
+        ret, corners = cv2.findChessboardCorners(gray_image, (8, 8), None)
+        if not ret:
+            raise ValueError("Chessboard not detected")
+
+        # Step 2: Warp to top-down view
+        warped = warp_chessboard(image, corners)
+
+        # Step 3: Detect pieces
+        detections = yolo_model.predict(warped)
+
+        # Step 4: Generate FEN
+        fen = generate_fen(detections)
+
+        # Step 5: Validate FEN
+        if not validate_fen(fen):
+            raise ValueError("Invalid FEN")
+
+        return fen
+
+    except ValueError as e:
+        print(f"Error: {e}")
+        return None
+```
+
+### **User Feedback (Potientaly in future updates)**
 - **Why**: Allow users to correct errors (e.g., misclassified pieces).
 - **How**: Highlight ambiguous squares in the UI and provide correction options.
 
