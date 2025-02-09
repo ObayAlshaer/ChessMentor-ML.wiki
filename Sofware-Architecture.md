@@ -221,4 +221,4 @@ By combining **YOLO for piece detection** and **OpenCV for grid alignment**, we 
   1. Convert trained models to Core ML or TensorFlow Lite.
   2. Reimplement critical logic (e.g., grid detection, FEN generation) in Swift.
   3. Build the user interface (UI) using SwiftUI or UIKit.
-```
+
