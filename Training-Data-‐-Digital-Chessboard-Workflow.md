@@ -1,5 +1,3 @@
-# Training Data - Digital Chessboard Workflow 
-
 ## Overview
 For our digital chessboard workflow, we aim to train a YOLO-based machine learning model to detect chessboard pieces accurately from digital images, specifically Chess.com boards captured through photos, screenshots, or digital exports.
 
