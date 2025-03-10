@@ -24,10 +24,10 @@ Below is an example of a properly formatted image for training YOLO and uploadin
 **✅ Format:** JPEG (.jpg)  
 **✅ Image Size:** 800×800 pixels  
 **✅ Color Model:** RGB  
-**✅ File Size:** ~100 KB (efficient for processing)  
+**✅ File Size:** ~100-250 KB (efficient for processing)  
 **✅ DPI:** 72 pixels/inch (not an issue for YOLO training)  
 
-![IMG_2239 (2)](https://github.com/user-attachments/assets/363d5766-e13d-4b67-a8f6-f14c68749216)
+![IMG_2243_cropped](https://github.com/user-attachments/assets/caf8ce97-0740-4d20-9b7a-aace77a6df21)
 
 ---
 
