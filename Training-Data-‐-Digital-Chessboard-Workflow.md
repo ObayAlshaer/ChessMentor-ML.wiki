@@ -29,7 +29,7 @@ To **mitigate this issue**, we are:
 | Theme Name                 | # Images | Source Type                               |
 |----------------------------|----------|-------------------------------------------|
 | **Classic Green (default)**| **350**  | Camera (280), Screenshots (70)            |
-| **Brown (Flat)**           | **200**  | Camera (160), Screenshots (40)            |
+| **Brown (Flat, Classic Pieces)**           | **200**  | Camera (160), Screenshots (40)            |
 | **Icy Sea**                | **80**   | Camera (65), Screenshots (15)             |
 | **Dark Wood (Walnut)**     | **150**  | Camera (120), Screenshots (30)            |
 | **High-Contrast (B&W)**    | **100**  | Camera (80), Screenshots (20)             |
