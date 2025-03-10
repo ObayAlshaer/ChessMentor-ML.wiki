@@ -29,7 +29,7 @@ To **mitigate this issue**, we are:
 | Theme Name                 | # Images | Source Type                               |
 |----------------------------|----------|-------------------------------------------|
 | **Classic Green (default)**| **350**  | Camera (280), Screenshots (70)            |
-| **Brown (Flat, Classic Pieces)**           | **200**  | Camera (160), Screenshots (40)            |
+| **Brown (Flat, Classic Pieces)** | **200** | Camera (160), Screenshots (40) |
 | **Icy Sea**                | **80**   | Camera (65), Screenshots (15)             |
 | **Dark Wood (Walnut)**     | **150**  | Camera (120), Screenshots (30)            |
 | **High-Contrast (B&W)**    | **100**  | Camera (80), Screenshots (20)             |
@@ -54,6 +54,7 @@ To achieve our target accuracy (≥ 95% chessboard detection and ≥ 90% piece d
 | **Total**     | **1000 images**      | **1000 images** |
 
 ## Labeling Strategy
+We are using **Roboflow** for annotation, which allows us to efficiently label and manage our dataset while ensuring consistency across different board themes and piece types.
 - We will label individual chess pieces with bounding boxes on **full chessboard images**.
 - Our labels will include:
   - `white_pawn`, `white_rook`, `white_knight`, `white_bishop`, `white_queen`, `white_king`
@@ -102,4 +103,5 @@ cv2.imwrite('augmented_image.png', augmented)
 - Set up the augmentation pipeline using Albumentations.
 - Train the YOLO model and export it to CoreML for integration into our iOS application.
 - Continuously validate the model’s performance and improve based on user feedback.
+
 
