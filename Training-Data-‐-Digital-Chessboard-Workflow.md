@@ -103,4 +103,3 @@ cv2.imwrite('augmented_image.png', augmented)
 - Train the YOLO model and export it to CoreML for integration into our iOS application.
 - Continuously validate the model’s performance and improve based on user feedback.
 
-
