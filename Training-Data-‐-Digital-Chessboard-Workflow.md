@@ -2,6 +2,8 @@
 
 ## Image Size, Cropping & Format
 For optimal training quality, all images in our dataset will be **cropped to 800×800 pixels** before annotation and saved in **JPEG (.jpg) format at 90–95% quality**. This ensures that YOLO receives the same type of input during both training and real-world inference.
+We have developed a Chessboard Cropping Tool, available in our GitHub repository, to automate this process:
+🔗 [ChessboardDetector GitHub Repository](https://github.com/otoua046/ChessboardDetector/tree/main)
 
 ### **Why Crop the Images Before Training?**
 - **Consistency with App Workflow**: Our app **pre-crops** the chessboard before running YOLO. Training on full-screen images would introduce unnecessary variations (UI elements, glare, side menus), making detection harder.
