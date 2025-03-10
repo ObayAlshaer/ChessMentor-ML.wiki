@@ -52,7 +52,7 @@ FEN notation requires **exact square-level precision**. Even with advanced objec
   warped = cv2.warpPerspective(image, M, (800, 800))
   ```
 
-### **Step 3: Detect Pieces with YOLO**
+### **Step 3: Detect Pieces with YOLOv11s**
 - **Why**: YOLO provides fast, accurate piece detection.
 - **How**: Run YOLO on the warped image.
   ```python
@@ -99,7 +99,7 @@ FEN notation requires **exact square-level precision**. Even with advanced objec
   warped = cv2.warpPerspective(image, M, (800, 800))
   ```
 
-### **Step 4: Detect Pieces with YOLO**
+### **Step 4: Detect Pieces with YOLOv11s**
 - **Why**: YOLO handles overlapping pieces and varying lighting.
 - **How**: Run YOLO on the warped image.
   ```python
@@ -142,7 +142,7 @@ def class_name_to_fen(class_name):
 
 ---
 
-## **7. Why YOLO?**
+## **7. Why YOLOv11s?**
 - **Unified Pipeline**: Works for both digital and real-life boards.
 - **Handles Overlaps**: Detects overlapping pieces better than classification models.
 - **Real-Time Performance**: Processes images in <50ms on modern devices.
