@@ -80,6 +80,13 @@ To ensure our dataset represents real-world usage, we conducted a deep analysis 
   - `white_pawn`, `white_rook`, `white_knight`, `white_bishop`, `white_queen`, `white_king`
   - `black_pawn`, `black_rook`, `black_knight`, `black_bishop`, `black_queen`, `black_king`
 
+## Bias Prevention Strategy
+- 1️⃣ Use a Mix of Opening, Midgame, and Endgame Positions: Ensure dataset includes game states where some pawns are missing (not just opening positions).
+
+- 2️⃣ Include Tactics & Studies: Some datasets can include puzzle positions, sacrifices, and pawnless endgames to balance things.
+
+- 3️⃣ Filter Out Too Many “Full Pawn Ranks” Boards: If too many images have 8 pawns per side, balance it by adding captured-pawn scenarios.
+
 ## Data Augmentation
 We will use augmentation techniques to automatically simulate image quality variations such as:
 
